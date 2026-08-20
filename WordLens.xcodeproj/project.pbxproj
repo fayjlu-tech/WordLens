@@ -1,0 +1,483 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0BA5CF0AFEE1B153D1CFD48A /* SpeechService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3C5090E853110C5F494D4EB /* SpeechService.swift */; };
+		0C39788C0CA3599983ED7D39 /* llama.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 4B44D58B3D7E408BCB512FE2 /* llama.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		1BE3D6BCB7DADF38D7CFC70B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 17B30AA6036AD6EAFAF9F78D /* Assets.xcassets */; };
+		27017C34CD05ACF665C98D4B /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 47971044182512AF6195405B /* Metal.framework */; };
+		2C9A75ABE35E255D2998FB3B /* WordLensApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C63105BD9C040BC5C3C7AB3 /* WordLensApp.swift */; };
+		36890085CCBF1522C9F834BC /* ModelSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20CD483EDFACC34F3F128A1A /* ModelSetupView.swift */; };
+		389EFA6A00BB6F07631CF7B6 /* DeviceNotSupportedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E58203D8C8E12EA960D51AC /* DeviceNotSupportedView.swift */; };
+		3B30310A7D4571F6F87421A8 /* Accelerate.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BAF96B68E467D1863AA0563D /* Accelerate.framework */; };
+		471FD0DF0560B4B5F20A0B03 /* DeviceCapability.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8CE205FC9D68268B3659DF9 /* DeviceCapability.swift */; };
+		49AC5E35187257DC740AFFAD /* llama.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4B44D58B3D7E408BCB512FE2 /* llama.xcframework */; };
+		50F98ECDE1A37A28805A1968 /* ObjectHighlightView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 117CD2FB0BF53D9D736FC2A2 /* ObjectHighlightView.swift */; };
+		620FC7413C6701E8A219F460 /* DeviceRestriction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51724DE9E472BD951F530BE2 /* DeviceRestriction.swift */; };
+		6886F6664F5FD4D479DBCA80 /* DetectedWord.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7863964ECA8BCA9B3394141 /* DetectedWord.swift */; };
+		6B707569C277B53782DB547C /* AppStoreContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6782A8273B48710C10FA4E37 /* AppStoreContent.swift */; };
+		84140738D3AD8D3ED408A506 /* CameraPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AADE8C0EBB47BBF6629B582 /* CameraPicker.swift */; };
+		947F006B9279091810B6610F /* DictionaryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19B3C8CB2FA347B6427C9CD6 /* DictionaryService.swift */; };
+		99D294FB7D7EDCA2C1726595 /* WordLensIcon.svg in Resources */ = {isa = PBXBuildFile; fileRef = 69A4B16E0600137089208070 /* WordLensIcon.svg */; };
+		A873B3BF502D9454B040BB11 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D11CDAD9D33EC52043FED663 /* ContentView.swift */; };
+		C414D65B5F4C2DB5809FB225 /* ModelSetupViewEN.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84945F0265843B2A8D36D9AF /* ModelSetupViewEN.swift */; };
+		D2E3F40516273849AAB7C1D2 /* WordBookViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7F0C1D2E3F40516273849AA /* WordBookViews.swift */; };
+		CAE74A49FFC25752E0B545CC /* MetalKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E538945B20FC9BA5440E51DF /* MetalKit.framework */; };
+		CF343334D5F69A6E4760B9D9 /* ModelStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41837B609AAEDF5C59D9A676 /* ModelStore.swift */; };
+		D418BC8569E4F36DC0A17EC0 /* WordRecognizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 872271D16CFF4E19CDE98B4B /* WordRecognizer.swift */; };
+		FA17D734AEDA27C60DAE6CAB /* WordBookStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B3ADA192F4FE46F1DFC3132 /* WordBookStore.swift */; };
+		FEAE81449C79A94E9AB2F5AA /* LlamaRuntime.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98332E6713E625AECADA6B37 /* LlamaRuntime.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		7F15609483B405E07520CC2A /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				0C39788C0CA3599983ED7D39 /* llama.xcframework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0C63105BD9C040BC5C3C7AB3 /* WordLensApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordLensApp.swift; sourceTree = "<group>"; };
+		117CD2FB0BF53D9D736FC2A2 /* ObjectHighlightView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObjectHighlightView.swift; sourceTree = "<group>"; };
+		17B30AA6036AD6EAFAF9F78D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		19B3C8CB2FA347B6427C9CD6 /* DictionaryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DictionaryService.swift; sourceTree = "<group>"; };
+		1B3ADA192F4FE46F1DFC3132 /* WordBookStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordBookStore.swift; sourceTree = "<group>"; };
+		20CD483EDFACC34F3F128A1A /* ModelSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelSetupView.swift; sourceTree = "<group>"; };
+		41837B609AAEDF5C59D9A676 /* ModelStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelStore.swift; sourceTree = "<group>"; };
+		47971044182512AF6195405B /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+		4B44D58B3D7E408BCB512FE2 /* llama.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = llama.xcframework; path = Frameworks/llama.xcframework; sourceTree = "<group>"; };
+		4BECBE08F99B32EC943A2213 /* WordLens.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WordLens.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		51724DE9E472BD951F530BE2 /* DeviceRestriction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceRestriction.swift; sourceTree = "<group>"; };
+		5AADE8C0EBB47BBF6629B582 /* CameraPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPicker.swift; sourceTree = "<group>"; };
+		6782A8273B48710C10FA4E37 /* AppStoreContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStoreContent.swift; sourceTree = "<group>"; };
+		69A4B16E0600137089208070 /* WordLensIcon.svg */ = {isa = PBXFileReference; lastKnownFileType = text; path = WordLensIcon.svg; sourceTree = "<group>"; };
+		6E58203D8C8E12EA960D51AC /* DeviceNotSupportedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceNotSupportedView.swift; sourceTree = "<group>"; };
+		84945F0265843B2A8D36D9AF /* ModelSetupViewEN.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelSetupViewEN.swift; sourceTree = "<group>"; };
+		872271D16CFF4E19CDE98B4B /* WordRecognizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordRecognizer.swift; sourceTree = "<group>"; };
+		8C9A769ECA667DD02D3896CB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		98332E6713E625AECADA6B37 /* LlamaRuntime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LlamaRuntime.swift; sourceTree = "<group>"; };
+		A3C5090E853110C5F494D4EB /* SpeechService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechService.swift; sourceTree = "<group>"; };
+		B7F0C1D2E3F40516273849AA /* WordBookViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordBookViews.swift; sourceTree = "<group>"; };
+		BAF96B68E467D1863AA0563D /* Accelerate.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Accelerate.framework; path = System/Library/Frameworks/Accelerate.framework; sourceTree = SDKROOT; };
+		C7863964ECA8BCA9B3394141 /* DetectedWord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetectedWord.swift; sourceTree = "<group>"; };
+		D11CDAD9D33EC52043FED663 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D8CE205FC9D68268B3659DF9 /* DeviceCapability.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceCapability.swift; sourceTree = "<group>"; };
+		E538945B20FC9BA5440E51DF /* MetalKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MetalKit.framework; path = System/Library/Frameworks/MetalKit.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B63904149B8971F59B0BDDCA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				49AC5E35187257DC740AFFAD /* llama.xcframework in Frameworks */,
+				27017C34CD05ACF665C98D4B /* Metal.framework in Frameworks */,
+				CAE74A49FFC25752E0B545CC /* MetalKit.framework in Frameworks */,
+				3B30310A7D4571F6F87421A8 /* Accelerate.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		47541E9B65D1E948D2B90B2D /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				C7863964ECA8BCA9B3394141 /* DetectedWord.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		65E312DFE196D1B567D33984 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				D8CE205FC9D68268B3659DF9 /* DeviceCapability.swift */,
+				51724DE9E472BD951F530BE2 /* DeviceRestriction.swift */,
+				19B3C8CB2FA347B6427C9CD6 /* DictionaryService.swift */,
+				98332E6713E625AECADA6B37 /* LlamaRuntime.swift */,
+				41837B609AAEDF5C59D9A676 /* ModelStore.swift */,
+				A3C5090E853110C5F494D4EB /* SpeechService.swift */,
+				1B3ADA192F4FE46F1DFC3132 /* WordBookStore.swift */,
+				872271D16CFF4E19CDE98B4B /* WordRecognizer.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		81B81E9E56C558E2BC14F908 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				BAF96B68E467D1863AA0563D /* Accelerate.framework */,
+				4B44D58B3D7E408BCB512FE2 /* llama.xcframework */,
+				47971044182512AF6195405B /* Metal.framework */,
+				E538945B20FC9BA5440E51DF /* MetalKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		866EF73EBD0B106A6903C224 /* IconSource */ = {
+			isa = PBXGroup;
+			children = (
+				69A4B16E0600137089208070 /* WordLensIcon.svg */,
+			);
+			path = IconSource;
+			sourceTree = "<group>";
+		};
+		A23CB31255A1E8B5BCFE62D8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4BECBE08F99B32EC943A2213 /* WordLens.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		ADBD439DF9D4D698AB6D31FE /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				6782A8273B48710C10FA4E37 /* AppStoreContent.swift */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B16CE60151174842A9D3F936 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				5AADE8C0EBB47BBF6629B582 /* CameraPicker.swift */,
+				D11CDAD9D33EC52043FED663 /* ContentView.swift */,
+				6E58203D8C8E12EA960D51AC /* DeviceNotSupportedView.swift */,
+				20CD483EDFACC34F3F128A1A /* ModelSetupView.swift */,
+				84945F0265843B2A8D36D9AF /* ModelSetupViewEN.swift */,
+				117CD2FB0BF53D9D736FC2A2 /* ObjectHighlightView.swift */,
+				B7F0C1D2E3F40516273849AA /* WordBookViews.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B320A4BD4782A0055165D612 /* WordLens */ = {
+			isa = PBXGroup;
+			children = (
+				17B30AA6036AD6EAFAF9F78D /* Assets.xcassets */,
+				8C9A769ECA667DD02D3896CB /* Info.plist */,
+				0C63105BD9C040BC5C3C7AB3 /* WordLensApp.swift */,
+				866EF73EBD0B106A6903C224 /* IconSource */,
+				47541E9B65D1E948D2B90B2D /* Models */,
+				ADBD439DF9D4D698AB6D31FE /* Resources */,
+				65E312DFE196D1B567D33984 /* Services */,
+				B16CE60151174842A9D3F936 /* Views */,
+			);
+			path = WordLens;
+			sourceTree = "<group>";
+		};
+		CB7024BF6D6817DF9CACEFBB = {
+			isa = PBXGroup;
+			children = (
+				B320A4BD4782A0055165D612 /* WordLens */,
+				81B81E9E56C558E2BC14F908 /* Frameworks */,
+				A23CB31255A1E8B5BCFE62D8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7E555CDA02ED3BD78B044A7E /* WordLens */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 48901F5316276CA900701432 /* Build configuration list for PBXNativeTarget "WordLens" */;
+			buildPhases = (
+				8423027C74EB39C376CFB06D /* Sources */,
+				11A0FE7DF446546E6E636154 /* Resources */,
+				B63904149B8971F59B0BDDCA /* Frameworks */,
+				7F15609483B405E07520CC2A /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WordLens;
+			packageProductDependencies = (
+			);
+			productName = WordLens;
+			productReference = 4BECBE08F99B32EC943A2213 /* WordLens.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1E86C58C9327C442F158820C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					7E555CDA02ED3BD78B044A7E = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = FE0B1D632DB3A454C26AFDED /* Build configuration list for PBXProject "WordLens" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CB7024BF6D6817DF9CACEFBB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A23CB31255A1E8B5BCFE62D8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7E555CDA02ED3BD78B044A7E /* WordLens */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		11A0FE7DF446546E6E636154 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1BE3D6BCB7DADF38D7CFC70B /* Assets.xcassets in Resources */,
+				99D294FB7D7EDCA2C1726595 /* WordLensIcon.svg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8423027C74EB39C376CFB06D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6B707569C277B53782DB547C /* AppStoreContent.swift in Sources */,
+				84140738D3AD8D3ED408A506 /* CameraPicker.swift in Sources */,
+				A873B3BF502D9454B040BB11 /* ContentView.swift in Sources */,
+				6886F6664F5FD4D479DBCA80 /* DetectedWord.swift in Sources */,
+				471FD0DF0560B4B5F20A0B03 /* DeviceCapability.swift in Sources */,
+				389EFA6A00BB6F07631CF7B6 /* DeviceNotSupportedView.swift in Sources */,
+				620FC7413C6701E8A219F460 /* DeviceRestriction.swift in Sources */,
+				947F006B9279091810B6610F /* DictionaryService.swift in Sources */,
+				FEAE81449C79A94E9AB2F5AA /* LlamaRuntime.swift in Sources */,
+				36890085CCBF1522C9F834BC /* ModelSetupView.swift in Sources */,
+				C414D65B5F4C2DB5809FB225 /* ModelSetupViewEN.swift in Sources */,
+				CF343334D5F69A6E4760B9D9 /* ModelStore.swift in Sources */,
+				50F98ECDE1A37A28805A1968 /* ObjectHighlightView.swift in Sources */,
+				0BA5CF0AFEE1B153D1CFD48A /* SpeechService.swift in Sources */,
+				FA17D734AEDA27C60DAE6CAB /* WordBookStore.swift in Sources */,
+				D2E3F40516273849AAB7C1D2 /* WordBookViews.swift in Sources */,
+				2C9A75ABE35E255D2998FB3B /* WordLensApp.swift in Sources */,
+				D418BC8569E4F36DC0A17EC0 /* WordRecognizer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		28C23FBDBAA220D7CF6885DA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		4098F005CF1A7D7C3F1FD088 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 3TT2U862VL;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"Frameworks\"",
+				);
+				INFOPLIST_FILE = WordLens/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.heo.wordlens;
+				PRODUCT_NAME = WordLens;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		699B41F1140392CFD8AF62BA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 3TT2U862VL;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"Frameworks\"",
+				);
+				INFOPLIST_FILE = WordLens/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.heo.wordlens;
+				PRODUCT_NAME = WordLens;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		986D91ACB9B5A0BB266A087C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		48901F5316276CA900701432 /* Build configuration list for PBXNativeTarget "WordLens" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				699B41F1140392CFD8AF62BA /* Debug */,
+				4098F005CF1A7D7C3F1FD088 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FE0B1D632DB3A454C26AFDED /* Build configuration list for PBXProject "WordLens" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				986D91ACB9B5A0BB266A087C /* Debug */,
+				28C23FBDBAA220D7CF6885DA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1E86C58C9327C442F158820C /* Project object */;
+}

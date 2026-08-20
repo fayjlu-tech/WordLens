@@ -1,0 +1,9 @@
+{
+  "id" : "348239e5-f858-4069-b62c-aaa5ebcf4c00",
+  "targets" : [
+    {
+      "id" : "9cd8dd0d-0677-48e7-8b90-9672ad21c033",
+      "name" : "WordLens"
+    }
+  ]
+}
