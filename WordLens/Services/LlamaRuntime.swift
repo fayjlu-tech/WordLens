@@ -68,7 +68,7 @@ actor LlamaRuntime {
 
     private func ensureLoaded() throws {
         trace("loading local model")
-        guard DeviceCapability.supportsLocalModel else {
+        guard DeviceRestriction.isSupported else {
             throw RuntimeError.deviceUnsupported
         }
         let store = ModelStore.self

@@ -25,15 +25,15 @@ enum AppStoreContent {
     ].joined(separator: ",")
 
     // MARK: - Privacy URLs
-    static let privacyPolicyURL = "https://example.com/privacy"
-    static let supportURL = "https://example.com/support"
-    static let marketingURL = "https://example.com"
+    static let privacyPolicyURL = "https://github.com/fayjlu-tech/WordLens/blob/main/PRIVACY_POLICY.md"
+    static let supportURL = "https://github.com/fayjlu-tech/WordLens/issues"
+    static let marketingURL = "https://github.com/fayjlu-tech/WordLens"
 
     // MARK: - Contact
-    static let reviewContactFirstName = ""
-    static let reviewContactLastName = ""
-    static let reviewContactPhone = ""
-    static let reviewContactEmail = ""
+    static let reviewContactFirstName = "Wen"
+    static let reviewContactLastName = "Zheng"
+    static let reviewContactPhone = "+86-18611384411"
+    static let reviewContactEmail = "mosquito99@126.com"
 
     // MARK: - Localizations
     static var localizations: [LocalizationContent] {
@@ -77,7 +77,7 @@ enum AppStoreContent {
 
         【支持设备】
 
-        需要 iPhone 15 Pro 及以上机型（iOS 17+）
+        支持 iPhone 15 Pro、iPhone 15 Pro Max、iPhone 16 Pro、iPhone 16 Pro Max，以及 iPhone 17 全系和后续 iPhone 机型（iOS 17+）
 
         约 1.6GB 模型下载，离线使用
         """,
@@ -129,7 +129,7 @@ enum AppStoreContent {
 
         【支援設備】
 
-        需要 iPhone 15 Pro 及以上機型（iOS 17+）
+        支援 iPhone 15 Pro、iPhone 15 Pro Max、iPhone 16 Pro、iPhone 16 Pro Max，以及 iPhone 17 全系列和後續 iPhone 機型（iOS 17+）
 
         約 1.6GB 模型下載，離線使用
         """,
@@ -181,7 +181,7 @@ enum AppStoreContent {
 
         【Supported Devices】
 
-        Requires iPhone 15 Pro or later (iOS 17+)
+        Requires iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16 Pro, iPhone 16 Pro Max, the iPhone 17 family, or later iPhone models (iOS 17+).
 
         ~1.6GB model download, works offline
         """,

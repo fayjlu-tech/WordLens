@@ -4,39 +4,26 @@ import Metal
 /// Runtime requirements for the local Qwen3-VL model.
 enum DeviceRestriction {
 
-    /// Minimum supported device generation
-    enum MinimumGeneration: Int, CaseIterable {
-        case iphone15Pro = 15
-        case iphone16Pro = 16
-        case iphone17 = 17
-
-        var description: String {
-            switch self {
-            case .iphone15Pro: return "iPhone 15 Pro"
-            case .iphone16Pro: return "iPhone 16 Pro"
-            case .iphone17: return "iPhone 17"
-            }
-        }
-
-        var displayName: String {
-            switch self {
-            case .iphone15Pro: return "iPhone 15 Pro 或更新机型"
-            case .iphone16Pro: return "iPhone 16 Pro 或更新机型"
-            case .iphone17: return "iPhone 17 或更新机型"
-            }
-        }
-    }
-
     // MARK: - Device Identification
 
-    /// Used only for the compatibility screen copy. Actual eligibility is
-    /// based on capabilities so new devices do not need a model identifier update.
-    static let minimumGeneration = MinimumGeneration.iphone15Pro
+    static let supportedDevicesSummary =
+        "iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16 Pro, iPhone 16 Pro Max, and all iPhone 17 models"
+
+    private static let supportedModelIdentifiers: Set<String> = [
+        "iPhone16,1", "iPhone16,2",
+        "iPhone17,1", "iPhone17,2",
+        "iPhone18,1", "iPhone18,2", "iPhone18,3", "iPhone18,4", "iPhone18,5"
+    ]
 
     // MARK: - Compatibility Check
 
     /// Check if current device meets minimum requirements
     static var isSupported: Bool {
+#if targetEnvironment(simulator)
+        return true
+#else
+        guard isSupportedModel else { return false }
+
         // Must be arm64 (all modern devices are)
         guard isArm64 else { return false }
 
@@ -46,6 +33,22 @@ enum DeviceRestriction {
         // The model and projector need memory headroom together. Do not allow
         // a hard-coded model list to bypass this requirement.
         return DeviceCapability.supportsLocalModel
+#endif
+    }
+
+    /// Check the concrete iPhone family before allowing a large model download.
+    private static var isSupportedModel: Bool {
+        let identifier = currentModelIdentifier
+        if supportedModelIdentifiers.contains(identifier) { return true }
+
+        // Future iPhone generations remain eligible when they meet the memory
+        // requirement. This excludes all iPads and older iPhone generations.
+        guard identifier.hasPrefix("iPhone"),
+              let comma = identifier.firstIndex(of: ","),
+              let family = Int(identifier[..<comma].dropFirst("iPhone".count)) else {
+            return false
+        }
+        return family >= 19
     }
 
     /// Check if device is arm64 architecture
@@ -93,17 +96,18 @@ enum DeviceRestriction {
             "iPhone16,1": "iPhone 15 Pro",
             "iPhone16,2": "iPhone 15 Pro Max",
             // iPhone 16
-            "iPhone17,1": "iPhone 16",
-            "iPhone17,2": "iPhone 16 Pro",
-            "iPhone17,3": "iPhone 16 Plus",
-            "iPhone17,4": "iPhone 16 Pro Max",
+            "iPhone17,1": "iPhone 16 Pro",
+            "iPhone17,2": "iPhone 16 Pro Max",
+            "iPhone17,3": "iPhone 16",
+            "iPhone17,4": "iPhone 16 Plus",
             // iPhone 17
-            "iPhone18,1": "iPhone 17 Air",
-            "iPhone18,2": "iPhone 17",
-            "iPhone18,3": "iPhone 17 Pro",
-            "iPhone18,4": "iPhone 17 Pro Max",
-            // SE
-            "iPhone17,5": "iPhone SE 4",
+            "iPhone18,1": "iPhone 17 Pro",
+            "iPhone18,2": "iPhone 17 Pro Max",
+            "iPhone18,3": "iPhone 17",
+            "iPhone18,4": "iPhone Air",
+            "iPhone18,5": "iPhone 17e",
+            // iPhone 16e
+            "iPhone17,5": "iPhone 16e",
             // Future
             "iPhone19,1": "iPhone 18 (推测)",
             "iPhone19,2": "iPhone 18 Pro (推测)",
@@ -115,13 +119,19 @@ enum DeviceRestriction {
 
     /// Why this device is not supported (for error message)
     static var unsupportedReason: String? {
+#if targetEnvironment(simulator)
+        return nil
+#else
+        if !isSupportedModel {
+            return "This device is not supported."
+        }
         if !hasMetalSupport {
-            return "此设备不支持 Metal 图形处理，无法运行本地 AI 模型"
+            return "This device does not support the Metal graphics required by the local AI model."
         }
         if DeviceCapability.physicalMemoryGB < 7.0 {
             return "此设备内存不足 7GB，无法运行本地 AI 模型（当前: \(String(format: "%.1f", DeviceCapability.physicalMemoryGB))GB）"
         }
-        let deviceName = currentDeviceModelName
-        return "「拍图学词」需要 \(minimumGeneration.displayName)，当前设备为 \(deviceName)"
+        return "This device cannot run the local AI model reliably."
+#endif
     }
 }

@@ -23,8 +23,8 @@ struct ModelSetupView: View {
                     .font(.footnote)
                     .foregroundStyle(.tertiary)
 
-                if !DeviceCapability.supportsLocalModel {
-                    Label("This device may not have enough memory to run the local model stably", systemImage: "exclamationmark.triangle")
+                if !DeviceRestriction.isSupported {
+                    Label(DeviceRestriction.unsupportedReason ?? "此设备不受支持", systemImage: "exclamationmark.triangle")
                         .font(.footnote)
                         .foregroundStyle(.orange)
                         .multilineTextAlignment(.center)
@@ -51,7 +51,7 @@ struct ModelSetupView: View {
                     }
                     .buttonStyle(.borderedProminent)
                     .tint(.teal)
-                    .disabled(!DeviceCapability.supportsLocalModel)
+                    .disabled(!DeviceRestriction.isSupported)
 
                     Link("View on ModelScope", destination: ModelStore.modelScopePageURL)
                         .font(.footnote)

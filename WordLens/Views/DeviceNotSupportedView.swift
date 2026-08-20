@@ -44,11 +44,11 @@ struct DeviceNotSupportedView: View {
 
 private struct SupportedDevicesList: View {
     let devices = [
-        ("iPhone 17", "iPhone 17 Pro Max"),
-        ("iPhone 17 Pro", "iPhone 17 Air"),
-        ("iPhone 16", "iPhone 16 Pro Max"),
-        ("iPhone 16 Pro", "iPhone 16 Plus"),
         ("iPhone 15 Pro", "iPhone 15 Pro Max"),
+        ("iPhone 16 Pro", "iPhone 16 Pro Max"),
+        ("iPhone 17", "iPhone Air"),
+        ("iPhone 17 Pro", "iPhone 17 Pro Max"),
+        ("iPhone 17e", "and later iPhone models"),
     ]
 
     var body: some View {

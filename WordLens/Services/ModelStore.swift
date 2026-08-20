@@ -105,6 +105,10 @@ final class ModelStore: NSObject, ObservableObject {
 
     func download() {
         guard downloadTask == nil else { return }
+        guard DeviceRestriction.isSupported else {
+            downloadError = DeviceRestriction.unsupportedReason ?? "This device is not supported"
+            return
+        }
         downloadError = nil
         downloadProgress = 0
         retryCount = 0
