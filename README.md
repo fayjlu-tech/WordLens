@@ -21,3 +21,9 @@
 - 内存警告时卸载模型
 
 本地模型层参考 PaperReader 的 `llama.xcframework`、`mtmd` 图片输入和 GGUF 管理实现。
+
+## 隐私与支持
+
+- [隐私政策](PRIVACY_POLICY.md)
+- [支持页面](SUPPORT.md)
+- [提交问题](https://github.com/fayjlu-tech/WordLens/issues)
